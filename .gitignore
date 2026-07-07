@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# lgpio runtime notify pipe
+.lgd-nfy0
+
+# Claude Code local config
+.claude/
